@@ -1,3 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>myStuff</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fbfaf7;
+      color: #1d1d1b;
+      font-family: "EB Garamond", Garamond, Georgia, serif;
+    }
+    main {
+      width: min(920px, 100% - 48px);
+      margin: 0 auto;
+      padding: clamp(40px, 9vw, 110px) 0 56px;
+    }
+    h1 {
+      margin: 0 0 clamp(30px, 6vw, 64px);
+      font-size: clamp(3rem, 9vw, 6rem);
+      font-weight: 400;
+      line-height: 1;
+      text-align: center;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(24px, 5vw, 56px);
+    }
+    .work { color: inherit; text-decoration: none; }
+    .work:focus-visible { outline: 2px solid #006580; outline-offset: 7px; }
+    .frame {
+      padding: 5px;
+      background: #2a2a28;
+      box-shadow: 0 10px 22px -8px rgb(0 0 0 / 28%);
+    }
+    .mat {
+      padding: clamp(10px, 2vw, 19px);
+      background: #fff;
+      box-shadow: inset 2px 2px 4px rgb(0 0 0 / 8%);
+    }
+    .mat img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #e2dfd8;
+    }
+    .placard {
+      display: block;
+      margin-top: 12px;
+      font-size: 1.35rem;
+      font-weight: 500;
+      text-align: center;
+    }
+    .work:hover .placard, .work:focus-visible .placard {
+      color: #006580;
+      text-decoration: underline;
+    }
+    @media (max-width: 560px) {
+      .gallery { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>myStuff</h1>
+    <nav class="gallery" aria-label="myStuff links">
+      <a class="work" href="https://angelofthe510.github.io/intheworks/">
+        <div class="frame"><div class="mat"><img src="image_drop/thumb-008.jpg" alt=""></div></div>
+        <span class="placard">Project List</span>
+      </a>
+      <a class="work" href="https://www.youtube.com/@angelinthebayarea">
+        <div class="frame"><div class="mat"><img src="image_drop/thumb-016.jpg" alt=""></div></div>
+        <span class="placard">YouTube</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
+
+<!-- This is the OLD BCC Landing Page Below
+      Travel to the end of the page to find the closing bracket
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -158,7 +244,9 @@
           <a href="#independent">Independent Studies</a>
         </nav>
       </div>
+-->
       <!-- Ollie the Owl: upload the official BCC owl as image_drop/bcc-owl.png -->
+<!--
       <div class="owl-wrap">
         <img src="image_drop/bcc-owl.png" alt="Ollie the Owl, Berkeley City College mascot" onerror="this.parentNode.style.display='none'">
       </div>
@@ -491,3 +579,5 @@
 
 </body>
 </html>
+
+-->
